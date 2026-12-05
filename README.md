@@ -9,6 +9,7 @@
 - [模块 01：Agent 核心架构与运行机制](domains/agent-engineering/modules/01-agent-runtime/README.md)（已发布）
 - [模块 02：任务规划与执行控制](domains/agent-engineering/modules/02-task-planning/README.md)（已发布）
 - [模块 03：上下文工程](domains/agent-engineering/modules/03-context-engineering/README.md)（已发布）
+- [模块 04：记忆与知识管理](domains/agent-engineering/modules/04-memory-knowledge/README.md)（已发布）
 
 当前以问题驱动的模块研究建设知识库：一次一个模块，充分检索、综合整理、质检通过后写入，回读验证并记录进度。阅读学习可在知识建设之后按需开展。
 
