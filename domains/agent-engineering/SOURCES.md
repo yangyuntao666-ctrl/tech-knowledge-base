@@ -53,4 +53,4 @@
 
 ## 模块 08 已核验来源
 
-[模块 08 证据索引与质检记录](modules/08-security-governance/EVIDENCE.md)：2026-12-05，19 组来源。涵盖 Codex 2026-11-18 沙箱工程文章及官方历史安全公告、Claude Code 沙箱和权限、DeepSeek Harness 审批/沙箱与 SAFETY 声明、MCP 2026-07-28 授权规范、OWASP Agentic Top 10/LLM01/ASI04/ACS、NIST AI RMF、CaMeL、CapLite、自适应防御评估、AgentDojo 与公开安全研究。重点区分权限、审批、隔离、控制流及数据流；明确历史修复、内部训练事件、未实测和非独立审核边界。
+[模块 08 证据索引与质检记录](modules/08-security-governance/EVIDENCE.md)：2026-12-05，21 组来源（含增量复核新增 OWASP AI Agent Security Cheat Sheet 与 RFC 9700）。涵盖 Codex 2026-11-18 沙箱工程文章及官方历史安全公告、Claude Code 沙箱和权限、DeepSeek Harness 审批/沙箱与 SAFETY 声明、MCP 2026-07-28 授权规范、OWASP Agentic Top 10/LLM01/ASI04/ACS、NIST AI RMF、CaMeL、CapLite、自适应防御评估、AgentDojo 与公开安全研究。重点区分权限、审批、隔离、控制流及数据流；明确历史修复、内部训练事件、未实测和非独立审核边界。
