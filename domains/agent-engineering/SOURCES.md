@@ -42,3 +42,7 @@
 ## 模块 05 已核验来源
 
 [模块 05 证据索引与质检记录](modules/05-tools-extensions/EVIDENCE.md)：2026-12-05，19 组来源证据。涵盖 MCP 2026-07-28 当前规范及 2025-11-25 历史对照、Tasks 扩展、SDK 迁移入口、OpenAI/Anthropic 工具设计与动态发现、Agent Skills、Codex/Claude Code Hooks 与插件、DeepSeek Harness 工具注册与执行边界、Pi 动态工具示例、BFCL、2026 年工具发现研究及公开故障报告。明确协议版本、产品能力和通用工程策略的区别；未运行的方案与故障均注明限制。
+
+## 模块 06 已核验来源
+
+[模块 06 证据索引与质检记录](modules/06-long-running-state/EVIDENCE.md)：2026-12-05，18 组来源。涵盖 Codex App Server 与 Goals、Anthropic 长任务及 Managed Agents、DeepSeek 会话持久化与 checkpoint policy、LangGraph Checkpointers/Interrupts/Time Travel、Temporal 持久执行与版本控制、Claude Agent SDK 会话及文件恢复、三条公开故障记录及 2026 年 8–11 月恢复研究。重点区分接纳与持久确认、会话与环境、不同重放语义、未确认副作用与当前权限；明确版本、未复现及非独立审核限制。
