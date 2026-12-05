@@ -1,8 +1,8 @@
 # Agent 工程资料索引
 
-核验日期：2026-12-05。以下 17 个链接已重新打开，确认页面可访问、来源与主题相符；登记不等于全文精读或逐项验证实现。活跃仓库内容会变化，深入研究时记录实际版本。
+以下是前期整理的候选来源，保留以便逐模块研究。此次规划调整未重新逐条打开或核验这些链接；正式研究时必须复核可访问性、归属、日期、版本和具体结论的支持证据，必要时修正或删除。登记不等于精读或验证。活跃仓库内容会变化，深入研究时记录实际版本。
 
-| 阶段 | 官方资料 / 项目 | 研究重点 |
+| 原路线编号（历史参考） | 候选资料 / 项目 | 研究重点 |
 | --- | --- | --- |
 | 01 | [Anthropic: Building effective AI agents](https://www.anthropic.com/research/building-effective-agents) | Workflow 与 Agent 选择；经典原理与历史实现区分 |
 | 01 | [OpenAI: Unrolling the Codex agent loop](https://openai.com/index/unrolling-the-codex-agent-loop/) | 运行循环和上下文 |
@@ -21,4 +21,4 @@
 | 07 | [OpenAI: Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox/) | 安全执行与隔离，2026-11-18 |
 | 02/07 | [OpenAI: Harness engineering](https://openai.com/index/harness-engineering/) | 渐进式知识加载、工程约束与反馈 |
 
-未复核的第三方解读、论文及具体版本接口暂不收入正式索引，后续按主题核验补充。持续关注重要架构变化、实际故障、设计取舍和可迁移方案，不追求无意义的资料数量。
+当前模块编号以 [ROADMAP.md](ROADMAP.md) 为准，后续按实际研究重新关联；未复核的第三方解读、论文及具体版本接口暂不收入正式索引，后续按主题核验补充。持续关注重要架构变化、实际故障、设计取舍和可迁移方案，不追求无意义的资料数量。
