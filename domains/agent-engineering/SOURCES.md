@@ -46,3 +46,7 @@
 ## 模块 06 已核验来源
 
 [模块 06 证据索引与质检记录](modules/06-long-running-state/EVIDENCE.md)：2026-12-05，18 组来源。涵盖 Codex App Server 与 Goals、Anthropic 长任务及 Managed Agents、DeepSeek 会话持久化与 checkpoint policy、LangGraph Checkpointers/Interrupts/Time Travel、Temporal 持久执行与版本控制、Claude Agent SDK 会话及文件恢复、三条公开故障记录及 2026 年 8–11 月恢复研究。重点区分接纳与持久确认、会话与环境、不同重放语义、未确认副作用与当前权限；明确版本、未复现及非独立审核限制。
+
+## 模块 07 已核验来源
+
+[模块 07 证据索引与质检记录](modules/07-fault-tolerance/EVIDENCE.md)：2026-12-05，19 组来源。涵盖 HTTP RFC 9110、AWS 幂等及退避、Google SRE、Azure 熔断/隔离/补偿模式、Stripe 幂等契约、OpenAI/Claude API 与 SDK、DeepSeek Harness 重试机制、Codex 重试及传输回退源码、LangGraph/Temporal 容错、公开故障记录及 2026 年工具异常恢复与失败透明研究。明确区分请求重试、语义修复、结果对账和业务补偿，记录版本及未实测限制。
