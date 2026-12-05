@@ -30,3 +30,7 @@
 ## 模块 02 已核验来源
 
 [模块 02 证据索引与质检记录](modules/02-task-planning/EVIDENCE.md)：2026-12-05，18 组证据及一项补充阅读。涵盖 Codex Goals 与公开续接模板、Claude Code、DeepSeek 规划/Todo 包、Anthropic 与 Cursor 工程实验、LangChain 规划策略及 Deep Agents 0.7.0 固定提交、规划研究论文与公开问题报告。已区分当前实现、历史资料、预印本、正式会议论文与未复现故障。其他候选来源仍按相关模块复核。
+
+## 模块 03 已核验来源
+
+[模块 03 证据索引与质检记录](modules/03-context-engineering/EVIDENCE.md)：2026-12-05，23 组来源。涵盖 Codex、Claude Code/Claude API、DeepSeek Harness、Pi、Deep Agents、Agent Skills 规范、经典长上下文与检索研究、JetBrains 工程实验、2026 年正式论文摘要和近期压缩预印本，以及 Codex 公开故障报告。明确区分缓存、裁剪、摘要、卸载与原生压缩，记录分支版本限制、未复现实验及公开故障的证据边界。其他模块的候选来源仍需按专题复核。
