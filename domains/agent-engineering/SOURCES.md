@@ -34,3 +34,7 @@
 ## 模块 03 已核验来源
 
 [模块 03 证据索引与质检记录](modules/03-context-engineering/EVIDENCE.md)：2026-12-05，23 组来源。涵盖 Codex、Claude Code/Claude API、DeepSeek Harness、Pi、Deep Agents、Agent Skills 规范、经典长上下文与检索研究、JetBrains 工程实验、2026 年正式论文摘要和近期压缩预印本，以及 Codex 公开故障报告。明确区分缓存、裁剪、摘要、卸载与原生压缩，记录分支版本限制、未复现实验及公开故障的证据边界。其他模块的候选来源仍需按专题复核。
+
+## 模块 04 已核验来源
+
+[模块 04 证据索引与质检记录](modules/04-memory-knowledge/EVIDENCE.md)：2026-12-05，20 组来源。涵盖 Codex 两阶段记忆管线与读写模板、Claude Code、Anthropic 2026 年 11 月记忆研究、LangChain、Letta、Mem0、Graphiti/Zep、DeepSeek 官方会话架构及明确标识的社区记忆插件、RAG/GraphRAG、LongMemEval、MemoryAgentBench、LoCoMo、MemoryDojo、MemSecBench、HEAMS 和公开功能请求。区分原始事实、经验、派生索引、权威规则与用户画像；记录版本及未实测限制。其他候选来源仍按对应专题核验。
