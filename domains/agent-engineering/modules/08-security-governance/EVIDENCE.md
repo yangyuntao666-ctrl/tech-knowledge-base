@@ -2,22 +2,22 @@
 
 [模块入口](README.md) · [工程策略与问题解决](工程策略与问题解决.md)
 
-研究日期：2026-12-05。证据来自官方工程文章、产品文档、公开协议、开源设计、安全公告、风险治理网站及研究摘要。以下 19 组来源均在本轮打开并检查相关内容或摘要；未分析 PDF、部署沙箱、复现漏洞、执行安全测试或进行独立第三方审核。滚动文档和分支不得替代实际版本验证。
+研究日期：2026-12-05。证据来自官方工程文章、产品文档、公开协议、开源设计、安全公告、风险治理网站及研究摘要。以下 21 组来源已打开并检查相关内容或摘要；未分析 PDF、部署沙箱、复现漏洞、执行安全测试或进行独立第三方审核。滚动文档和分支不得替代实际版本验证。
 
 ## 1. 证据索引
 
 | ID | 来源与版本 | 支持内容与边界 |
 | --- | --- | --- |
 | S01 | [OpenAI: Inside the Codex sandbox](https://openai.com/index/inside-the-codex-sandbox/)，2026-11-18 | OS 特定沙箱的统一接口、权限配置、进程树继承、代理与 OS 强制网络边界；针对文章描述的命令执行设计，不外推全部产品能力或实际环境保证 |
-| S02 | [OpenAI: Running Codex safely at OpenAI](https://openai.com/index/running-codex-safely/)，2026 年工程文章 | 组织配置、沙箱与审批职责、auto-review、受控网络及日志；内部部署经验，不复制为所有用户默认配置 |
-| S03 | [OpenAI: Designing AI agents to resist prompt injection](https://openai.com/index/designing-agents-to-resist-prompt-injection/)，2026 年工程文章 | 社会工程风险、source-sink 分析、限制实际影响；不宣称分类器或模型训练足以彻底消除注入 |
+| S02 | [OpenAI: Running Codex safely at OpenAI](https://openai.com/index/running-codex-safely/)，2026-05-08 工程文章 | 组织配置、沙箱与审批职责、auto-review、受控网络及日志；内部部署经验，不复制为所有用户默认配置 |
+| S03 | [OpenAI: Designing AI agents to resist prompt injection](https://openai.com/index/designing-agents-to-resist-prompt-injection/)，2026-03-11 工程文章 | 社会工程风险、source-sink 分析、限制实际影响；不宣称分类器或模型训练足以彻底消除注入 |
 | S04 | [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/)，当前 HTML 入口 | ASI01–ASI10 风险分类；只核验网页及相关条目，未分析下载 PDF，不把分类当事故率或认证 |
 | S05 | [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework)，含 2024-07-26 发布 NIST AI 600-1 的说明 | 风险治理和生成式 AI Profile 的存在及用途；只核验官方入口说明，未分析 Profile PDF 或评定合规 |
 | S06 | [Claude Code: Configure the sandboxed Bash tool](https://code.claude.com/docs/en/sandboxing)，滚动文档，12-05 查阅 | 沙箱约束 Shell、未覆盖工具和进程、平台及失败回退、严格模式和 failIfUnavailable；配置、例外和实际平台版本均需复核，不认为沙箱覆盖整个宿主 |
 | S07 | [Claude Code: Configure permissions](https://code.claude.com/docs/en/permissions)，滚动文档 | 工具审批、一次/会话/持久授权区别及权限规则；不泛化为其他产品的模式或规则优先级 |
 | S08 | [DeepSeek Harness approval](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/approval.md) / [sandbox package](https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/sandbox/sandbox/README.md)，master | 单次批准、缺少回答方时拒绝、取消时丢弃迟到回答、沙箱后端不可用时拒绝；公开契约，未固定 SHA 或测试实际组合 |
-| S09 | [DeepSeek Harness SAFETY](https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md?ref=explainx)，master | 官方声明开发者预览、未经安全审计，不应作为不可信工作负载唯一安全控制；不是本模块独立审计结论 |
-| S10 | [OpenAI: Keeping your data safe when an AI agent clicks a link](https://openai.com/index/ai-agent-link-safety/?trk=article-ssr-frontend-pulse_little-text-block)，2026 年文章 | 请求 URL 也可能传递信息，具体链接安全与多层防护；不推断任何域名或产品能保证无泄漏 |
+| S09 | [DeepSeek Harness SAFETY](https://github.com/deepseek-ai/deepseek-harness/blob/master/SAFETY.md)，master | 官方声明开发者预览、未经安全审计，不应作为不可信工作负载唯一安全控制；不是本模块独立审计结论 |
+| S10 | [OpenAI: Keeping your data safe when an AI agent clicks a link](https://openai.com/index/ai-agent-link-safety/)，2026 年文章 | 请求 URL 也可能传递信息，具体链接安全与多层防护；不推断任何域名或产品能保证无泄漏 |
 | S11 | [Defeating Prompt Injections by Design (CaMeL)](https://arxiv.org/abs/2503.18813)，2025-03-24 初版 | 控制/数据流与 capability 的防御研究，明确存在研究假设和边界；依据摘要与可见文字，不转载利用方式或采用数值作为生产保证 |
 | S12 | [Adaptive Evaluation of Out-of-Band Defenses Against Prompt Injection](https://arxiv.org/abs/2606.26479)，2026-06-25 / [CapLite](https://arxiv.org/abs/2611.17115)，2026-11-12，预印本 | 静态基准的局限、确定性策略的研究方向、小模型生成安全工件的风险；实验未复现，不主张全部任务都能事先确定写入 |
 | S13 | [MCP 2026-07-28 Authorization](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization) / [Authorization Security Considerations](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/security-considerations) / [2025-11-25 Security Best Practices](https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices) | HTTP 授权及最小 scope、资源/受众绑定、PKCE、安全存储；stdio 与 HTTP 区别；旧版安全指南作为历史补充，不把历史端点当新版规范 |
@@ -26,9 +26,12 @@
 | S16 | [OWASP LLM01:2026 Prompt Injection](https://genai.owasp.org/llm2026/llm012026-prompt-injection/) / [ASI04 Supply Chain](https://genai.owasp.org/agentic-applications-2026/asi04-agentic-supply-chain-vulnerabilities/) | 最小权限、外部数据分离、实际动作审查、依赖和来源治理、适应性测试；网站案例为风险线索，不逐个验证二手事故或复述攻击步骤 |
 | S17 | [AgentDojo 项目 README](https://github.com/sequrity-ai/agentdojo/blob/main/README.md)，main；项目引述 NeurIPS 2024 | 动态工具环境中的提示词注入安全评价；未运行 benchmark 或使用模型榜单，分支和 API 可能变化 |
 | S18 | [OpenAI: How we monitor internal coding agents for misalignment](https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/)，2026 年工程文章 | 真实运行监测中的外来指令影响及对监测模型的干扰风险；内部场景不外推其他系统发生率 |
-| S19 | [OWASP Agent Control Standard (ACS)](https://genai.owasp.org/resource/agent-control-standard-acs/?trk=public_post_comment-text)，2026-09-01 | 官方入口说明可移植中间件 Hook 与运行时声明式控制方向；仅核验项目介绍，未审查完整规范、实现或认证 |
+| S19 | [OWASP Agent Control Standard (ACS)](https://genai.owasp.org/resource/agent-control-standard-acs/)，2026-09-01 | 官方入口说明可移植中间件 Hook 与运行时声明式控制方向；仅核验项目介绍，未审查完整规范、实现或认证 |
 
-证据组是导航单位，不等于独立研究数。部分来源有跟踪参数，保留本轮实际核验 URL；不据此推断官方内部实现或承诺。
+| S20 | [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)，滚动文档，2026-12-05 查阅 | 精确动作审批绑定、原子消费单次批准、可信执行入口、Hook 失败行为、工作区配置风险和安全回归；为防御性工程指导，不等于完整实现审计 |
+| S21 | [IETF RFC 9700 / BCP 240](https://datatracker.ietf.org/doc/html/rfc9700)，2025-01 | OAuth 2.0 安全最佳实践、令牌受众与权限限制等；区分规范的 MUST、SHOULD 及部署条件，不代替业务授权 |
+
+证据组是导航单位，不等于独立研究数。增量复核使用无跟踪参数的官方入口；不据此推断官方内部实现或承诺。
 
 ## 2. 核心论断复核
 
@@ -60,7 +63,11 @@
 | 格式 | YAML 元数据、相对链接、证据编号及围栏检查；提交后回读 |
 | 局限 | 同一助手自审；未固定全部开源 commit，未做沙箱隔离实测、MCP 授权集成测试、安全渗透或独立审计；部分研究仅摘要 |
 
-## 4. 排除与后续增量
+## 4. 本轮增量复核（2026-12-05）
+
+接管时模块正文和专题索引已经存在，首页导航尚未同步。本轮回读既有三份文档并重新打开 S01–S19 的原始入口及关键相关段落，新增 S20–S21。修正 MCP HTTP 授权规范 SHOULD 与 MUST 的措辞区别，补充 Claude Code 沙箱不可用与非沙箱重试的不同控制及例外、一次性批准原子消费与外部效果对账、OAuth 安全基线和工作区配置风险。相关建议均为防御性工程综合，未执行真实权限变更、沙箱测试或安全实验。核对相对链接、证据编号、Markdown 围栏和公开内容；提交后回读验证。
+
+## 5. 排除与后续增量
 
 没有采用未经核验的攻击转载、漏洞利用说明、无条件放宽安全策略的操作教程或未经统一测试的防御率排名。未将 OWASP/NIST 的指导性资源写成合规认证，未将 ACS 的介绍页当作已经验证的跨框架强制实现，未将 Codex 历史已修复问题或内部模型训练事件写成现网漏洞。具体落地时固定真实版本、授权与环境范围，在专用测试环境进行合法回归和独立安全评审；记录真实结果再增量补充。
 
