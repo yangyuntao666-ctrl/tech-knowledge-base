@@ -4,8 +4,10 @@
 
 ## 当前专题
 
-- [Agent 工程与 Harness：学习路线](domains/agent-engineering/ROADMAP.md)
-- [Agent 工程与 Harness：资料索引](domains/agent-engineering/SOURCES.md)
+- [Agent 工程与 Harness：知识建设总规划](domains/agent-engineering/ROADMAP.md)
+- [Agent 工程与 Harness：候选资料与来源索引](domains/agent-engineering/SOURCES.md)
+
+当前以问题驱动的模块研究建设知识库：一次一个模块，充分检索、综合整理、质检通过后写入，回读验证并记录进度。阅读学习可在知识建设之后按需开展。
 
 ## 未来方向
 
