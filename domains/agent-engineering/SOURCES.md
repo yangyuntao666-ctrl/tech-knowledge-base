@@ -38,3 +38,7 @@
 ## 模块 04 已核验来源
 
 [模块 04 证据索引与质检记录](modules/04-memory-knowledge/EVIDENCE.md)：2026-12-05，20 组来源。涵盖 Codex 两阶段记忆管线与读写模板、Claude Code、Anthropic 2026 年 11 月记忆研究、LangChain、Letta、Mem0、Graphiti/Zep、DeepSeek 官方会话架构及明确标识的社区记忆插件、RAG/GraphRAG、LongMemEval、MemoryAgentBench、LoCoMo、MemoryDojo、MemSecBench、HEAMS 和公开功能请求。区分原始事实、经验、派生索引、权威规则与用户画像；记录版本及未实测限制。其他候选来源仍按对应专题核验。
+
+## 模块 05 已核验来源
+
+[模块 05 证据索引与质检记录](modules/05-tools-extensions/EVIDENCE.md)：2026-12-05，19 组来源证据。涵盖 MCP 2026-07-28 当前规范及 2025-11-25 历史对照、Tasks 扩展、SDK 迁移入口、OpenAI/Anthropic 工具设计与动态发现、Agent Skills、Codex/Claude Code Hooks 与插件、DeepSeek Harness 工具注册与执行边界、Pi 动态工具示例、BFCL、2026 年工具发现研究及公开故障报告。明确协议版本、产品能力和通用工程策略的区别；未运行的方案与故障均注明限制。
