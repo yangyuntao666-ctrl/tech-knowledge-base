@@ -13,6 +13,7 @@
 - [模块 05：工具与能力扩展](domains/agent-engineering/modules/05-tools-extensions/README.md)（已发布）
 - [模块 06：长任务与状态管理](domains/agent-engineering/modules/06-long-running-state/README.md)（已发布）
 - [模块 07：容错与异常处理](domains/agent-engineering/modules/07-fault-tolerance/README.md)（已发布）
+- [模块 08：安全与权限治理](domains/agent-engineering/modules/08-security-governance/README.md)（已发布）
 
 当前以问题驱动的模块研究建设知识库：一次一个模块，充分检索、综合整理、质检通过后写入，回读验证并记录进度。阅读学习可在知识建设之后按需开展。
 
