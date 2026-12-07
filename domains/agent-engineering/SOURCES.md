@@ -74,3 +74,7 @@
 ## 模块 13 已核验来源
 
 [模块 13 证据索引与质检记录](modules/13-production-architecture/EVIDENCE.md)：2026-12-07，21 组来源。涵盖 Codex App Server、Anthropic Managed Agents、Symphony、Temporal、PostgreSQL 18、AWS Outbox/SQS、RabbitMQ、MCP 固定历史规范、Kubernetes 多租户/安全/扩缩/部署、Google SRE、AWS 灾备及 OpenAI 2026 年 6 月官方事故复盘。重点区分控制面与执行面、投递与业务确认、租约与 fencing、版本与状态兼容、备份与独立还原；记录未实测及非独立审核限制。
+
+## 模块 14 已核验来源
+
+[模块 14 证据索引与质检记录](modules/14-patterns-decisions/EVIDENCE.md)：2026-12-07，14 组外部来源（包含重读与新增）及前十三模块固定基线综合回读。涵盖 Anthropic Agent patterns/Research/Context/Managed Agents/Evals、Google 等 Agent scaling 研究、Google SRE simplicity、Fowler Monolith First、Nygard ADR、GDS、OpenAI Harness engineering、NIST AI RMF、AWS Outbox。明确模式与成熟度为综合建议、未重新审查全部历史外部来源、未实测及非独立审核限制。

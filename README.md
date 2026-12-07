@@ -19,6 +19,9 @@
 - [模块 11：可观测性与故障诊断](domains/agent-engineering/modules/11-observability-diagnostics/README.md)（已发布）
 - [模块 12：评估与质量治理](domains/agent-engineering/modules/12-evaluation-quality/README.md)（已发布）
 - [模块 13：生产级 Agent 系统架构](domains/agent-engineering/modules/13-production-architecture/README.md)（已发布）
+- [模块 14：综合设计模式与决策指南](domains/agent-engineering/modules/14-patterns-decisions/README.md)（已发布）
+
+**Agent 工程专题计划内 14 个模块已完成。** 新读者可先打开[综合设计模式与决策指南](domains/agent-engineering/modules/14-patterns-decisions/README.md)，按实际问题渐进阅读其他模块；知识发布不等于生产运行认证。后续专题待明确指令。
 
 当前以问题驱动的模块研究建设知识库：一次一个模块，充分检索、综合整理、质检通过后写入，回读验证并记录进度。阅读学习可在知识建设之后按需开展。
 
