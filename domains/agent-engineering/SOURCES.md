@@ -58,3 +58,7 @@
 ## 模块 09 已核验来源
 
 [模块 09 证据索引与质检记录](modules/09-multi-agent-orchestration/EVIDENCE.md)：2026-12-05，17 组来源。涵盖 Google Research Agent 扩展研究、NeurIPS 2025 MAST、Anthropic Research、OpenAI Agents SDK、Codex subagents、LangChain、Claude Code subagents/teams、DeepSeek Harness 委派与共享任务包、Cursor、Symphony、A2A v1.0.1 规范及发行记录、公开故障报告与 2026 年协作研究。区分任务可分解性、控制权、上下文及环境隔离、共享任务板与分布式协调、独立验收及总预算，记录版本差异与未实测限制。
+
+## 模块 10 已核验来源
+
+[模块 10 证据索引与质检记录](modules/10-model-routing-resource/EVIDENCE.md)：2026-12-07，20 组来源。包括 RouteLLM、FrugalGPT、RouterBench、LLMRouterBench、OpenAI 与 Claude API 的缓存/限流/批处理、LiteLLM Router、llama.cpp 量化、PagedAttention、vLLM APC 和指标设计、DistServe，以及两条公开性能问题。区分任务质量路由与部署路由、级联与故障回退、缓存语义、任务级总预算及有效吞吐；保留动态版本、未复现及非独立审核限制。
