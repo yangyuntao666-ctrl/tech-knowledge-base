@@ -70,3 +70,7 @@
 ## 模块 12 已核验来源
 
 [模块 12 证据索引与质检记录](modules/12-evaluation-quality/EVIDENCE.md)：2026-12-07，20 组来源。涵盖 Anthropic Agent Evals、OpenAI 工作流评估与 Skills 实践、LangSmith、Inspect AI、MT-Bench、JudgeBench、2026 年 judge 偏差预印本、HumanEval、τ-bench/τ²-bench、Ragas、AgentDojo、SWE-bench 及 Verified/Pro 审计、Google SRE 灰度与 NIST AI RMF。区分业务验收与轨迹、元评估、随机可靠性、回归及生产质量治理，记录动态版本、未复现和非独立审核限制。
+
+## 模块 13 已核验来源
+
+[模块 13 证据索引与质检记录](modules/13-production-architecture/EVIDENCE.md)：2026-12-07，21 组来源。涵盖 Codex App Server、Anthropic Managed Agents、Symphony、Temporal、PostgreSQL 18、AWS Outbox/SQS、RabbitMQ、MCP 固定历史规范、Kubernetes 多租户/安全/扩缩/部署、Google SRE、AWS 灾备及 OpenAI 2026 年 6 月官方事故复盘。重点区分控制面与执行面、投递与业务确认、租约与 fencing、版本与状态兼容、备份与独立还原；记录未实测及非独立审核限制。

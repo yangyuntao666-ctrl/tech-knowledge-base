@@ -18,6 +18,7 @@
 - [模块 10：模型路由与资源优化](domains/agent-engineering/modules/10-model-routing-resource/README.md)（已发布）
 - [模块 11：可观测性与故障诊断](domains/agent-engineering/modules/11-observability-diagnostics/README.md)（已发布）
 - [模块 12：评估与质量治理](domains/agent-engineering/modules/12-evaluation-quality/README.md)（已发布）
+- [模块 13：生产级 Agent 系统架构](domains/agent-engineering/modules/13-production-architecture/README.md)（已发布）
 
 当前以问题驱动的模块研究建设知识库：一次一个模块，充分检索、综合整理、质检通过后写入，回读验证并记录进度。阅读学习可在知识建设之后按需开展。
 
