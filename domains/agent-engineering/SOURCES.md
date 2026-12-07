@@ -62,3 +62,7 @@
 ## 模块 10 已核验来源
 
 [模块 10 证据索引与质检记录](modules/10-model-routing-resource/EVIDENCE.md)：2026-12-07，20 组来源。包括 RouteLLM、FrugalGPT、RouterBench、LLMRouterBench、OpenAI 与 Claude API 的缓存/限流/批处理、LiteLLM Router、llama.cpp 量化、PagedAttention、vLLM APC 和指标设计、DistServe，以及两条公开性能问题。区分任务质量路由与部署路由、级联与故障回退、缓存语义、任务级总预算及有效吞吐；保留动态版本、未复现及非独立审核限制。
+
+## 模块 11 已核验来源
+
+[模块 11 证据索引与质检记录](modules/11-observability-diagnostics/EVIDENCE.md)：2026-12-07，23 组来源。涵盖 W3C Trace Context、OTel Trace/GenAI/采样/隐私/Collector、Prometheus、Google SRE、OpenAI Agents SDK、LangSmith、Langfuse、Temporal、ICML 2025 Who&When、ACL 2026 TraceElephant、2026 Who&When Pro 预印本及两条公开追踪故障报告。区分遥测与权威状态、采样与审计、异步关联与回放、诊断假设与已证实根因；记录动态版本、未复现及非独立审核限制。
