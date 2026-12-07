@@ -78,3 +78,7 @@
 ## 模块 14 已核验来源
 
 [模块 14 证据索引与质检记录](modules/14-patterns-decisions/EVIDENCE.md)：2026-12-07，14 组外部来源（包含重读与新增）及前十三模块固定基线综合回读。涵盖 Anthropic Agent patterns/Research/Context/Managed Agents/Evals、Google 等 Agent scaling 研究、Google SRE simplicity、Fowler Monolith First、Nygard ADR、GDS、OpenAI Harness engineering、NIST AI RMF、AWS Outbox。明确模式与成熟度为综合建议、未重新审查全部历史外部来源、未实测及非独立审核限制。
+
+## 模块 02 增量研究：目标漂移
+
+2026-12-07：[Agent 目标漂移与持续目标保持](modules/02-task-planning/目标漂移与持续目标保持.md) · [证据附录 G01–G12](modules/02-task-planning/EVIDENCE.md)。12 组重读/新增来源，含 AIES 2025 目标漂移研究、COLM 2024、ICLR 2026、PushBench、Codex 固定源码及三条公开故障报告。未复现实验及故障，原模块 S 编号与发布历史保留。

@@ -65,3 +65,24 @@
 - 本轮没有穷尽 2026-12-05 前所有新研究；若后续确需特定版本生产行为，固定源码快照并实测，再更新相关笔记。
 
 结论：按模块 02 的知识建设范围通过发布前自审。交付的是有证据边界的工程知识，不是生产认证或第三方独立评审。
+
+## 5. 增量专项：目标漂移与持续目标保持（2026-12-07）
+
+[专项正文](目标漂移与持续目标保持.md)。以下 G01–G12 为本轮重新读取或新增的来源组，与原 S01–S18 编号独立，不作为全部新增独立研究计数。
+
+| ID | 原始来源与版本 | 支持内容与边界 |
+| --- | --- | --- |
+| G01 | [Evaluating Goal Drift in Language Model Agents, AIES 2025](https://ojs.aaai.org/index.php/AIES/article/view/36541)，2025-10-15；[技术报告 v1 HTML](https://arxiv.org/html/2505.02709v1)，2025-05-05 | 模拟竞争目标、目标切换、行动与不行动、模式模仿相关性；已读正式摘要及报告相关结构，不外推长上下文阈值 |
+| G02 | [Measuring and Controlling Instruction (In)Stability in Language Model Dialogs](https://arxiv.org/abs/2402.10962)，COLM 2024 | 对话指令漂移、提示重复、CFG、split-softmax；已读实验/干预相关章节，历史模型及特定测试限制 |
+| G03 | [LLMs Get Lost In Multi-Turn Conversation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/59f6421e64707225fdf5b28840679a07-Abstract-Conference.html)，ICLR 2026 | 正式摘要：逐步需求、过早假设、后续恢复不足；非全部工具任务 |
+| G04 | [Drift No More? Context Equilibria](https://arxiv.org/abs/2510.07777)，2025-10-09 预印本 | 逐轮 KL 漂移及提醒干预，特定模拟环境；不使用为通用业务度量 |
+| G05 | [Push Your Agent](https://arxiv.org/abs/2605.23574)，2026-05-22 预印本 | QGP、PushBench、StateQGP/UnitQGP 与完成门禁/记忆基线比较；已读控制器及实验章节，限定可验收数量目标，未复现 |
+| G06 | [Using Goals in Codex](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)，滚动官方指南 | 线程级持久目标、可审计完成契约、预算与生命周期；不保证运行时无缺陷 |
+| G07 | [Codex continuation.md 固定提交](https://github.com/openai/codex/blob/474d0572d3bd0ae6f75a88d350a17180ca628e74/codex-rs/ext/goal/templates/goals/continuation.md)，本轮直接 GitHub 回读 blob d8ebe687ad1611a43f3277753f7832b93b2b8324 | 目标缺失/截断时读取全目标、范围保持、进展/真实等待/无进展分类、完成审计；提示文本不是实际硬强制或发布版保证 |
+| G08 | [Anthropic: Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)，2025 年工程文章 | 功能清单、进度文件、Git、单功能推进、端到端测试；厂商实验，文件指令非强制权限 |
+| G09 | [Anthropic: Harness design for long-running application development](https://www.anthropic.com/engineering/harness-design-long-running-apps)，2026 年工程文章 | 规划/生成/评价分工、sprint contract、逐项简化和 evaluator 局限；非普遍收益 |
+| G10 | [Codex #19910](https://github.com/openai/codex/issues/19910)，2026-04-28，读取时 closed | 压缩后全目标和审计丢失的用户报告及局部补丁经验；未核修复或复现 |
+| G11 | [Codex #34657](https://github.com/openai/codex/issues/34657)，2026-07-22，读取时 open | 反复规划而未交付核心产品的报告；未核真实计费、完整运行或根因 |
+| G12 | [Codex #53814](https://github.com/openai/codex/issues/53814)，2026-10-14，读取时 open | 文件引用目标被误判完成的报告，含作者提供的对照；未独立核验原始 trace 或根因 |
+
+增量自审：区分目标漂移与合法重规划、提示重复与硬门禁、真实等待与无进展、局部通过与全局验收。明确 G05 数量目标与开放任务差别、G04 预测分布度量不可直接代替业务指标、G07 固定主分支文件不等于用户安装版本。所有案例均为公开报告的原创概述，未复制个人标识和私有配置。专项方案、指标及提示词属于工程综合建议，未部署、未复现论文或 issue、未进行 A/B 实验、无独立 reviewer。arXiv G01 v2 和 Anthropic research 路径打开失败，改用可访问的 v1 HTML / engineering 原文；未将不可读内容作为证据。通过后以 GitHub 提交及回读为准。

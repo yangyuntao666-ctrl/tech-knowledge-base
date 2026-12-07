@@ -2,7 +2,7 @@
 title: Agent 任务规划与执行控制
 summary: 以目标契约、任务分解、规划策略选择、反馈驱动重规划与证据验收为核心，建立可控而非僵化的任务执行体系。
 concept_keywords: [Goal Contract, Task Decomposition, Plan-and-Execute, ReAct, Replanning, DAG, Rolling Horizon, Progress Tracking, Goal Drift, Acceptance Criteria]
-updated_at: 2026-12-05
+updated_at: 2026-12-07
 sources:
   - https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex
   - https://www.anthropic.com/research/harness-design-long-running-apps
@@ -13,7 +13,7 @@ sources:
 
 # 模块 02 · Agent 任务规划与执行控制
 
-[总规划](../../ROADMAP.md) · [模块 01](../01-agent-runtime/README.md) · [工程策略与故障处理](工程策略与问题解决.md) · [来源与质检](EVIDENCE.md)
+[总规划](../../ROADMAP.md) · [模块 01](../01-agent-runtime/README.md) · [工程策略与故障处理](工程策略与问题解决.md) · [目标漂移专项](目标漂移与持续目标保持.md) · [来源与质检](EVIDENCE.md)
 
 ## 1. 核心思想：目标稳定，计划可变，执行受控
 
@@ -155,3 +155,5 @@ flowchart TD
 工程上应建立“原始目标与成功条件 → 合适的规划策略 → 可执行任务 → 环境反馈 → 可控调整 → 真实验收”的闭环。目标契约、计划、实际状态和验证证据分别管理；复杂度根据任务不确定性和风险增长。
 
 [下一篇：工程策略与问题解决](工程策略与问题解决.md)。持久化与恢复细节、权限机制、协作调度、成本优化及完整评估分别留待模块 06、08、09、10、12。
+
+2026-12-07 增量研究：[Agent 目标漂移与持续目标保持](目标漂移与持续目标保持.md)，补充专项证据、重锚定、进度监测、分级干预及回归验证。
